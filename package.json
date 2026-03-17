@@ -1,0 +1,22 @@
+{
+  "name": "waline-service-Standalone",
+  "version": "1.0.0",
+  "description": "waline评论系统独立部署服务端项目",
+  "main": "./src/main.js",
+  "scripts": {
+    "init:db": "node ./src/init/init-database.js",
+    "dev": "nodemon ./src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@waline/vercel": "^1.39.3",
+    "dotenv": "^17.3.1",
+    "mysql2": "^3.20.0",
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": "20.14.0"
+  }
+}
